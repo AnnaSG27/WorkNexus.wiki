@@ -30,7 +30,8 @@ El sistema actúa como intermediario confiable, garantizando transparencia, traz
 El sistema implementa una arquitectura desacoplada:
 
 - Backend: Django
-- Frontend: Vite + JavaScript
+- Frontend: React + Vite
+- Base de datos: PostgresSQL
 - Comunicación: API REST
 - Contenerización: Docker
 
