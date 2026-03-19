@@ -5,8 +5,8 @@
 - Django
 
 ## Frontend
+- React
 - Vite
-- JavaScript
 
 ## Base de Datos
 - PostgreSQL 
