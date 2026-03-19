@@ -55,18 +55,49 @@ Entre los principales beneficios se encuentra la transparencia en las etapas del
 
 ## Implementación en Django
 
+## Arquitectura del Sistema
+
+WorkNexus implementa una arquitectura desacoplada basada en:
+
+- Backend: Django
+- Frontend: Vite + JavaScript
+- Comunicación: HTTP (API REST)
+
+### Backend (Django)
+Ubicación: `/BACKEND`
+
+Responsabilidades:
+- Gestión de usuarios (Authentication)
+- Lógica de negocio (WorkNexus)
+- Manejo de datos
+- Seguridad
+
+### Frontend
+Ubicación: `/FRONTEND`
+
+Responsabilidades:
+- Interfaz de usuario
+- Consumo de API
+- Experiencia de usuario
+
+### Contenerización
+
+El sistema utiliza Docker y docker-compose para:
+
+- Entornos reproducibles
+- Despliegue sencillo
+- Escalabilidad
+
+---
+
 ### Repositorio
 https://github.com/AnnaSG27/WorkNexus
-
-### Tecnologías
-- Django
-- PostgreSQL
-- Docker
 
 ---
 
 ## Notas 
 
-- Uso de migrations para control de base de datos
-- Separación de capas bajo arquitectura MVT
-- Sistema de autenticación implementado
+- Framework: Django
+- Base de datos: PostgreSQL (objetivo final)
+- Uso de migrations
+- Separación por apps
