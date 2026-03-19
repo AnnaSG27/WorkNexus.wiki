@@ -60,7 +60,7 @@ Entre los principales beneficios se encuentra la transparencia en las etapas del
 WorkNexus implementa una arquitectura desacoplada basada en:
 
 - Backend: Django
-- Frontend: Vite + JavaScript
+- Frontend: React + Vite
 - Comunicación: HTTP (API REST)
 
 ### Backend (Django)
