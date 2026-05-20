@@ -1,15 +1,2 @@
 # Pruebas de Ejecución
-
----
-
-## Vista principal
-
-
----
-
-## Login
-
-
----
-
-## Gestión de proyectos
+https://www.youtube.com/watch?v=G4msLuXhYYo
